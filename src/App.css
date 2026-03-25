@@ -11,7 +11,7 @@
     justify-content:center;
     gap: 60px;
     align-items:center;
-    background:linear-gradient(135deg,#667eea,#764ba2);
+    background:#222;
 }
 
 .counterContainer{
